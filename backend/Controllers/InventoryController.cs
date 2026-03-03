@@ -1,7 +1,7 @@
 
+using Microsoft.AspNetCore.Mvc;
 using InventoryApp.Models;
 using InventoryApp.Services;
-using Microsoft.AspNetCore.Mvc;
 
 namespace InventoryApp.Controllers;
 
